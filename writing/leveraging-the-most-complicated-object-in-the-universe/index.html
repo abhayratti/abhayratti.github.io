@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      // Light by default; dark only if the visitor chose it with the toggle. Runs before first paint.
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      })();
+    </script><title>Leveraging the Most Complicated Object in the Universe · Abhay</title><meta name="description" content="Everything You Need to Know About Brain-Computer Interfaces and Electroencephalography"><link rel="canonical" href="https://medium.com/@rattiabhay/leveraging-the-most-complicated-object-in-the-universe-fbfe74fb13a0"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#fbfaf7"><meta property="og:title" content="Leveraging the Most Complicated Object in the Universe · Abhay"><meta property="og:description" content="Everything You Need to Know About Brain-Computer Interfaces and Electroencephalography"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Nav.BPegq-6d.css"><style>.post-title[data-astro-cid-lyyfm76h]{margin-bottom:6px}.subtitle[data-astro-cid-lyyfm76h]{color:var(--nav);margin-bottom:6px}.date[data-astro-cid-lyyfm76h]{color:var(--muted);margin-bottom:36px;font-size:15px}.prose[data-astro-cid-lyyfm76h]{overflow-wrap:break-word}.prose[data-astro-cid-lyyfm76h] :where(p,ul,ol,pre,blockquote)+*{margin-top:22px}.prose[data-astro-cid-lyyfm76h] h2{font-family:var(--font-serif);color:var(--heading);margin:44px 0 14px;font-size:22px;font-weight:500;line-height:30px}.prose[data-astro-cid-lyyfm76h] ul,.prose[data-astro-cid-lyyfm76h] ol{padding-left:1.25em}.prose[data-astro-cid-lyyfm76h] code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em}.prose[data-astro-cid-lyyfm76h] pre{border-radius:4px;padding:16px 18px;font-size:15px;line-height:24px;overflow-x:auto}.prose[data-astro-cid-lyyfm76h] pre code{font-size:inherit}.prose[data-astro-cid-lyyfm76h] blockquote{border-left:2px solid var(--rule);color:var(--nav);margin-inline:0;padding-left:18px}.prose[data-astro-cid-lyyfm76h] img{max-width:100%;height:auto}.back[data-astro-cid-lyyfm76h]{color:var(--muted);margin-top:64px;font-size:15px}
+.page[data-astro-cid-ybatimd6]{max-width:688px;margin-inline:auto;padding:96px 24px 120px}.page[data-astro-cid-ybatimd6].wide{max-width:1008px}.page-header[data-astro-cid-ybatimd6]{flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 32px;display:flex}.page-name[data-astro-cid-ybatimd6]{font-size:32px;line-height:40px;text-decoration:none}.page-name[data-astro-cid-ybatimd6]:hover{text-decoration:underline 1px}.page-main[data-astro-cid-ybatimd6]{margin-top:72px}:where(.page-main h1){font-family:var(--font-serif);color:var(--heading);margin-bottom:28px;font-size:28px;font-weight:500;line-height:36px}:where(.page-main p+p){margin-top:22px}@media (width<=599.98px){.page[data-astro-cid-ybatimd6]{padding-top:56px}.page-main[data-astro-cid-ybatimd6]{margin-top:48px}}
+</style></head><body><button class="theme-toggle" type="button" aria-label="Night mode" aria-pressed="false" hidden data-astro-cid-l6lhmie6><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" data-astro-cid-l6lhmie6></path></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><circle cx="12" cy="12" r="4" data-astro-cid-l6lhmie6></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" data-astro-cid-l6lhmie6></path></svg></button><script>
+  (() => {
+    const button = document.querySelector('.theme-toggle');
+    const root = document.documentElement;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const sync = () => {
+      const dark = root.dataset.theme === 'dark';
+      button.setAttribute('aria-pressed', String(dark));
+      if (meta) meta.content = dark ? '#131416' : '#fbfaf7';
+    };
+    button.hidden = false;
+    sync();
+    button.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem('theme', root.dataset.theme);
+      } catch {}
+      sync();
+    });
+  })();
+</script><div class="page" data-astro-cid-ybatimd6><header class="page-header" data-astro-cid-ybatimd6><a class="name page-name" href="/" data-astro-cid-ybatimd6>Abhay</a><nav class="nav" aria-label="Main"><ul><li><a href="/projects/">projects</a></li><li><a href="/writing/" aria-current="page">writing</a></li><li><a href="/photography/">photography</a></li></ul></nav></header><main class="page-main" data-astro-cid-ybatimd6><article data-astro-cid-lyyfm76h><h1 class="post-title" data-astro-cid-lyyfm76h>Leveraging the Most Complicated Object in the Universe</h1><p class="subtitle" data-astro-cid-lyyfm76h>Everything You Need to Know About Brain-Computer Interfaces and Electroencephalography</p><p class="date" data-astro-cid-lyyfm76h><time datetime="2021-11-11" data-astro-cid-lyyfm76h>11 Nov 2021</time> · <a href="https://medium.com/@rattiabhay/leveraging-the-most-complicated-object-in-the-universe-fbfe74fb13a0" data-astro-cid-lyyfm76h>originally on Medium</a></p><div class="prose" data-astro-cid-lyyfm76h><p><em>Yes, the image above looks like it’s right out of an episode of Stranger Things</em></p>
+<p>Our brains are incredibly complex. In a single second, your brain can complete a <strong>billion billion</strong> (yes I meant to write that word twice) operations. For reference, a modern computer can only do about a billion operations per second…</p>
+<p>For this reason, the human brain is the most complicated object within the known universe. The sheer amount of power that is output from a relatively small organ is quite literally incomprehensible for modern-day science (there is still so much that is unknown about what goes on inside our own heads).</p>
+<p>So, why not leverage this power? Why not have our thoughts be a path of communication with technology? Why not explore this section of the body further and learn more about it?</p>
+<p>These “why not” questions are exactly what led to the exploration of brain-computer interfaces (BCIs) — systems that create a direct communication pathway between the brain and external devices. They do this by analyzing signals from your brain and programming them to execute a specific action on a device.</p>
+<p>This may sound like some super Sci-Fi, futuristic, Tony Stark type of technology, but it’s very real and currently under development, available in a variety of industries. In this article, I’m going to cover everything you need to know about BCIs from A-Z.</p>
+<p>Hopefully, you’re ready to be <em>psyched</em> out!</p>
+<h2 id="how-our-brains-generate-thesesignals">How Our Brains Generate These Signals</h2>
+<p>Before diving into BCIs, let’s take a step back and look at why and how our brains produce these signals that are analyzed by BCI systems.</p>
+<p><em>I mean, it’s a little crazy that there are billions of electrical currents in our brains moving around every second</em> 🥴</p>
+<h3 id="structure-of-aneuron">Structure of a Neuron</h3>
+<p>Okay, so let’s do a quick review — our brains are made up of billions of cells known as <strong>neurons</strong>. Their job is to be messengers for the brain. Whenever a certain action needs to take place, the neurons work as a chain and tell each other what’s going on and what needs to happen. Their “language” of communication is electrical and chemical signals.</p>
+<p>The Anatomy of a Neuron</p>
+<p>All you really need to take away from this diagram is that:</p>
+<ul>
+<li>The <strong>dendrite</strong> is the end of the neuron where signals are received</li>
+<li>The <strong>axon</strong> is where the electrical or chemical signal travels through</li>
+<li>The <strong>axon terminal</strong> is where these signals are released to communicate with other neurons</li>
+<li>The <strong>synapse</strong> is the very small space between two neurons where neurotransmitters (molecules carrying a signal) are passed through</li>
+</ul>
+<p>Now, let’s move on and talk a bit more about the science behind how and why we can transmit these electrical signals between different parts of the cell. To do this, we’re going to look at membrane potential, action potential, and postsynaptic potential.</p>
+<h3 id="membrane-potential">Membrane Potential</h3>
+<p>This is essentially the difference in electric charges between the outside and inside of a neuron. A neuron is surrounded by many ions (see diagram below) and at rest, the membrane potential of a neuron is around -70mV (millivolts). This signifies that there are more positive ions on the outside than on the inside of the cell.</p>
+<p>This potential of -70mV is maintained through the sodium-potassium (Na-K) pump (the green one up above). This pump is a transport protein that uses energy to pass out 3 Na+ ions and pump in 2 K+ ions, which helps maintain a negative membrane potential.</p>
+<p>There is also an ion channel (the blue one) which K+ can pass through rather easily. This channel is again just a protein that allows potassium to pass through the cell. K+ will pass through this channel and out the neuron until it is at an <strong>equilibrium</strong> of -70mV.</p>
+<p>TL;DR — every neuron has a way of regulating itself and the surrounding ions so that it stays at a charge of -70mV.</p>
+<h3 id="action-potential">Action Potential</h3>
+<p>An action potential is pretty much the exact opposite of membrane potential. Instead of keeping the neuron at a steady charge, it either rapidly increases or decreases the state of charge.</p>
+<p>As neurotransmitters from another neuron bind to the receptors on the dendrites of a new neuron, they cause depolarization (increases positive charge), which moves the membrane potential closer to 0mV.</p>
+<p>As depolarization continues to occur, the membrane potential reaches its <strong>threshold</strong> (-55mV). When the threshold is reached, a lot of Na+ channels open, which leads to a rush of positive ions.</p>
+<p>The rush of positive ions causes massive depolarization which brings the membrane potential to 0mV and eventually, into the positives. We call this the <strong>rising phase.</strong> The surge of positive ions creates an electrical signal known as the <strong>action potential.</strong></p>
+<p>The action potential travels down the neuron until it reaches its peak. During this peak, the Na+ channels close and K+ channels open, allowing K+ to flow out of the neuron. This loss of positive ions creates <strong>repolarization</strong> → known as the <strong>falling phase</strong> of the action potential. As the neuron returns to its resting membrane potential, it usually overshoots it and temporarily becomes <strong>hyperpolarized</strong>.</p>
+<p>During this state (the <strong>refractory period</strong>), it is very hard to get the neuron to fire again. Eventually, the K channels close and the neuron is back to normal. The signal generated by the action potential can cause the release of neurotransmitters at the axon terminals to pass the signal onto the next neuron.</p>
+<p>TL;DR — As neurotransmitters are transferred from <strong>neuron 1</strong> to <strong>neuron 2</strong>, it causes <strong>neuron</strong> 2’s charge to shoot up and create an electric current known as the action potential. The electric current travels to the other end of the cell to release neurotransmitters to <strong>neuron 3</strong>, and as it does this, <strong>neuron 2</strong> slowly returns to its resting membrane potential.</p>
+<h3 id="postsynaptic-potential">Postsynaptic Potential</h3>
+<p>A postsynaptic potential is defined as the changes in membrane potential. When a neuron fires (action potential), it releases neurotransmitters from its axon terminals. The electrical signal at the end of the axon is converted into a chemical signal and the axon releases chemical messengers called neurotransmitters.</p>
+<p>The neurotransmitters travel through the synapse to the dendrite and are converted back to electrical signals. The neurotransmitter molecules from the presynaptic neuron travel across the synapse. They bind with the receptors on the membrane of the postsynaptic neuron.</p>
+<p>When neurotransmitters bind with postsynaptic receptors, it either creates depolarization or hyperpolarization.</p>
+<ul>
+<li>Hyperpolarization → Increases the polarization (make it go further negative) and decreases the chance of the neuron firing an action potential. Known as Inhibitory Postsynaptic Potentials (IPSPs).</li>
+<li>Depolarization → Decreases the polarization (makes it go positive) and increases the chance of the neuron firing an action potential. Known as Excitatory Postsynaptic Potentials (EPSPs)</li>
+</ul>
+<p>This postsynaptic potential is what is measured by EEG BCI devices (we’ll talk about them more later).</p>
+<p>TL;DR — As neurotransmitters bind to the receptors on the dendrite of a neuron, they can either increase polarization (decreases the chance of the neuron firing an action potential) or decrease polarization (increase the chance of the neuron firing an action potential).</p>
+<h2 id="types-ofbcis">Types of BCIs</h2>
+<p>There are a plethora of BCI devices that are all good for different purposes and analyzing specific parts of the brain. Before we get into those, let’s establish two key terms that’ll be repeated throughout this article to describe a BCI device…</p>
+<p><strong>Spatial Resolution</strong> is how capable a device is of identifying which part of the brain is active (where the signal is coming from). Think of it as looking at a picture on your computer. The low spatial resolution would be a picture that’s super blurry and hard to make out. Whereas a picture with high spatial resolution would be much clearer and easier to view.</p>
+<p><strong>Temporal Resolution</strong> is how close the measured activity is to the actual timing of the neural activity. Pretty much, it’s the latency that a BCI device has or how quickly it can react and pick up a signal from the brain relative to when it happened. Likewise, having a high temporal resolution is good.</p>
+<p>kay now moving forward to the types of BCIs which can be put into 3 key categories: invasive, semi-invasive, and non-invasive.</p>
+<h3 id="invasive-bcis">Invasive BCIs</h3>
+<p>These BCI devices are surgically implemented into your head to achieve maximum temporal and spatial resolution. They work by having <strong>micro-electrodes</strong> measure the activity of an individual neuron in the <strong>cortex</strong>. The biggest issue right now with invasive BCIs is that they have the potential to create scars on the brain or be rejected by the body which in either case is not ideal.</p>
+<p>Because of all that, invasive BCIs are only used with humans in the case of a last resort emergency, like being used to <a href="https://www.technologyreview.com/2021/10/04/1036430/brain-implant-zaps-electricity-depression/">treat depression for a patient</a> after all else has failed.</p>
+<h3 id="semi-invasive-bcis">Semi-Invasive BCIs</h3>
+<p>As the name suggests, these BCI devices are still surgically placed in your head but don’t go all the way to your cortex. Instead, they sit on the <strong>dura</strong> and collect signals from there using electrodes. This is known as <strong>electrocorticography</strong> (ECoG).</p>
+<p>Its spatial and temporal resolution isn’t as great as an invasive BCI but is still much better than that of a non-invasive one. Similar to invasive BCIs, ECoG is also only used to treat <a href="https://www.aans.org/Patients/Neurosurgical-Conditions-and-Treatments/Epilepsy%20Electrocorticography">certain medical conditions like epilepsy</a>.</p>
+<p>A visualization of how an ECoG device would look once implanted. Photo by <a href="http://learn.neurotechedu.com/introtobci/">NeuroTechEdu</a></p>
+<h3 id="non-invasive-bcis">Non-Invasive BCIs</h3>
+<p>Probably the most socially accepted use of BCI technology, non-invasive BCI devices do not go inside your head, but instead use neuroimaging (producing images of the brain and its activity) or sit on the scalp to analyze brain signals.</p>
+<p>There are tons of non-invasive techniques to look at the brain, including:</p>
+<ul>
+<li>MEG</li>
+<li>PET</li>
+<li>fMRI</li>
+<li>fNIRS</li>
+<li><strong>EEG</strong></li>
+</ul>
+<p>The most common method, which is also going to be the focus of this article, is <strong>electroencephalography</strong> devices (which I’m just going to call EEG from now on so I don’t have to type out a million letters).</p>
+<h2 id="overview-of-how-eegsfunction">Overview of How EEGs Function</h2>
+<p>EEGs sit on the surface of the scalp and use electrodes to record electrical activity within the brain. The electrodes can either be <strong>wet</strong> or <strong>dry</strong> depending on what you’re looking to get out of the equipment.</p>
+<h3 id="electrodes-channels">Electrodes &amp; Channels</h3>
+<p><strong>Wet</strong> electrodes are covered with a saline solution of gel to increase their conductivity.</p>
+<p><strong>Dry</strong> electrodes are much easier to set up and use but they often lose some of the signals that are generated by the brain.</p>
+<p>The number of electrodes that are available on an EEG is referred to as the channels. With more channels, you can obtain a better signal and therefore, create BCIs that are much more accurate and sophisticated. Most commercial-use EEG headbands (like the Muse one below) only have around 5–8 channels. However, some high-end development EEGs can have up to 256 channels.</p>
+<h2 id="the-process-for-using-aneeg">The process for using an EEG</h2>
+<p>There are 5 key steps when using an EEG to go from just brain signals to end product:</p>
+<p><em>Signal Acquisition → Preprocessing → Feature Extraction → Classification → Translation</em></p>
+<h3 id="signal-acquisition">Signal Acquisition</h3>
+<p>This is fairly straightforward, you put on your EEG and start recording your brainwaves. Most EEGs nowadays come with any amplifiers and A/D converters you might need built-in. All you need is a computer to upload the data to and your EEG headset.</p>
+<h3 id="preprocessing-data">Preprocessing Data</h3>
+<p>Since EEGs are on your scalp and not actually inside of your brain, the spatial resolution on EEGs isn’t great. There’s a lot of <em>noise</em> that interferes with the data.</p>
+<p><em>What noise am I referring to?</em></p>
+<p>Think of your brain like a big party. The music, people chatting, and all the background noise are things like muscle movements and blinking which can interfere with the actual person you’re trying to speak to (brain signals you’re trying to acquire).</p>
+<p>Invasive BCIs would be the equivalent of standing right next to the person in the party. Semi-invasive would be like being right outside the door. And non-invasive is like being in a completely different room and trying to hear them by putting your ear right up against the wall.</p>
+<p>Preprocessing the data essentially involves filtering the data to get rid of this noise. This filtering is commonly done by applying a high-pass filter (which removes any frequencies below 1Hz) and a low-pass filter (which removes any frequencies above 90Hz).</p>
+<h3 id="feature-extraction--classification">Feature Extraction &amp; Classification</h3>
+<p>Now that you have some clean data that’s free of noise, you can start to extract the specific <strong>neural oscillations</strong> you’re looking for.</p>
+<p>Neural oscillations are the different types of frequencies that can be picked up by an EEG device. There are 5 main neural oscillations that you need to know:</p>
+<ul>
+<li>**Delta Waves (**1–4 Hz) are often associated with deep sleep.</li>
+<li><strong>Theta Waves</strong> (4–8 Hz) are associated with light sleep, drowsiness, or meditative states.</li>
+<li><strong>Alpha Waves</strong> (7.5–12.5 Hz) are associated with attention and awareness, which is often signified by the movement of your eyes (like blinking).</li>
+<li><strong>Beta Waves</strong> (13–30 Hz) are associated with high levels of concentration.</li>
+<li><strong>Gamma waves</strong> (30–70 Hz) are associated with learning and perception.</li>
+</ul>
+<p>Here’s a great image that summarizes neural oscillations well.</p>
+<p>AI has been a leading tool in improving the analysis of neural activity. So, if you want to take this even further, you can use machine-learning algorithms to classify different neural oscillations and send them to a specific class.</p>
+<h3 id="translation">Translation</h3>
+<p>Now that your signal has been classified and the key features are extracted, all that’s left to do is to assign a specific task to each feature. This is also done by applying an algorithm.</p>
+<p>For example, when you begin to feel drowsy, the algorithm will detect a rise in theta waves and send out an alert to your computer (or any other device) that prompts a notification saying, “You’re getting tired, time to call it a day.”</p>
+<h2 id="applications-ofeegs">Applications of EEGs</h2>
+<p>Now that you’re all caught up with the technical side of EEGs and BCIs, you might be wondering…</p>
+<p>“Abhay this is cool and all but like what do I <em>actually</em> do with this device?”</p>
+<p>There’s actually a ton of use-cases for EEG technology. Explaining each one would take far too long (and is honestly an entire article topic on its own *hint hint* 😉). However, here’s just a couple of examples across various industries with some short explanations:</p>
+<h3 id="entertainment">Entertainment</h3>
+<ul>
+<li>BCIs x Virtual Reality for Gaming → This is going to be huge, especially with the metaverse that Facebook (now Meta) is pushing. Imagine being able to use a VR headset without having any controllers in your hands — everything is being communicated by just thinking! This is going to revolutionize gaming forever!</li>
+</ul>
+<h3 id="security">Security</h3>
+<ul>
+<li>EEG Biometrics → It was discovered that everyone’s brain waves are unique, just like a fingerprint. So, why not encrypt highly sensitive data with the biometrics of your brain?</li>
+</ul>
+<h3 id="rehabilitation">Rehabilitation</h3>
+<ul>
+<li>Stroke Recovery → There’s been a couple of <a href="https://www.sciencedirect.com/science/article/pii/S2173580817300160#:~:text=EEG%20is%20a%20simple%2C%20low,the%20recovery%20process%20after%20stroke.">studies</a> done that have proven that EEGs can help with recovery after a stroke by increasing activity in certain parts of the brain.</li>
+<li>Addiction → <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2746385/">Studies</a> have shown that there’s a connection between EEG activity and drug dependency, meaning that EEGs could provide feedback on the mental state of a person as they are recovering from an addiction.</li>
+</ul>
+<h3 id="diagnostics">Diagnostics</h3>
+<ul>
+<li>Early Identification → Whether it be for a concussion, Alzheimer’s, or epilepsy, EEGs can work to identify the likelihood of someone developing one of these conditions by analyzing their brainwaves.</li>
+</ul>
+<h2 id="conclusion">Conclusion</h2>
+<p>If you’ve made it all the way to the end, you’re probably like me and find BCIs and EEGs super cool. Just this thought of being able to interact with external devices without even having to touch them seems unreal but it’s not far from becoming an everyday reality.</p>
+<p>As humans, our progression has always been directed towards improving efficiency. Cars were invented to help make travel more efficient, computers were created to speed up information processing, and now BCIs will eliminate the need for physical interaction with devices and therefore, drastically increase efficiency in communication.</p>
+<p>Not to mention the dozens of medical applications the technology has. With certain types of invasive BCIs, we could permanently cure depression or treat mental illness. Those with <a href="https://pubmed.ncbi.nlm.nih.gov/32164870/">prosthetic limbs could gain full function control</a> over them just by using their minds.</p>
+<p>However, all of this raises ethical concerns. Where do we draw the limit? Should this technology only be given to those in need of it (eg; they need it for medical treatment), or can anybody have access to it and be able to advance their mental and physical capabilities?</p>
+<p>Unfortunately, as excited as I am for the implementation of this technology, it’s not perfect. Yet, within the coming decades, I hope that we can define some ethical barriers that allow us to use this technology, that will quite literally change the way we live, to its full potential.</p>
+</div></article><p class="back" data-astro-cid-lyyfm76h><a href="/writing/" data-astro-cid-lyyfm76h>← all writing</a></p></main></div></body></html>

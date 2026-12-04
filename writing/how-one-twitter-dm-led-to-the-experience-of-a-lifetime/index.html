@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      // Light by default; dark only if the visitor chose it with the toggle. Runs before first paint.
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      })();
+    </script><title>How One Twitter DM Led to the Experience of a Lifetime · Abhay</title><meta name="description" content="My Takeaways from NFT NYC 2021"><link rel="canonical" href="https://medium.com/@rattiabhay/how-one-twitter-dm-led-to-the-experience-of-a-lifetime-40f7cd372251"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#fbfaf7"><meta property="og:title" content="How One Twitter DM Led to the Experience of a Lifetime · Abhay"><meta property="og:description" content="My Takeaways from NFT NYC 2021"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Nav.BPegq-6d.css"><style>.post-title[data-astro-cid-lyyfm76h]{margin-bottom:6px}.subtitle[data-astro-cid-lyyfm76h]{color:var(--nav);margin-bottom:6px}.date[data-astro-cid-lyyfm76h]{color:var(--muted);margin-bottom:36px;font-size:15px}.prose[data-astro-cid-lyyfm76h]{overflow-wrap:break-word}.prose[data-astro-cid-lyyfm76h] :where(p,ul,ol,pre,blockquote)+*{margin-top:22px}.prose[data-astro-cid-lyyfm76h] h2{font-family:var(--font-serif);color:var(--heading);margin:44px 0 14px;font-size:22px;font-weight:500;line-height:30px}.prose[data-astro-cid-lyyfm76h] ul,.prose[data-astro-cid-lyyfm76h] ol{padding-left:1.25em}.prose[data-astro-cid-lyyfm76h] code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em}.prose[data-astro-cid-lyyfm76h] pre{border-radius:4px;padding:16px 18px;font-size:15px;line-height:24px;overflow-x:auto}.prose[data-astro-cid-lyyfm76h] pre code{font-size:inherit}.prose[data-astro-cid-lyyfm76h] blockquote{border-left:2px solid var(--rule);color:var(--nav);margin-inline:0;padding-left:18px}.prose[data-astro-cid-lyyfm76h] img{max-width:100%;height:auto}.back[data-astro-cid-lyyfm76h]{color:var(--muted);margin-top:64px;font-size:15px}
+.page[data-astro-cid-ybatimd6]{max-width:688px;margin-inline:auto;padding:96px 24px 120px}.page[data-astro-cid-ybatimd6].wide{max-width:1008px}.page-header[data-astro-cid-ybatimd6]{flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 32px;display:flex}.page-name[data-astro-cid-ybatimd6]{font-size:32px;line-height:40px;text-decoration:none}.page-name[data-astro-cid-ybatimd6]:hover{text-decoration:underline 1px}.page-main[data-astro-cid-ybatimd6]{margin-top:72px}:where(.page-main h1){font-family:var(--font-serif);color:var(--heading);margin-bottom:28px;font-size:28px;font-weight:500;line-height:36px}:where(.page-main p+p){margin-top:22px}@media (width<=599.98px){.page[data-astro-cid-ybatimd6]{padding-top:56px}.page-main[data-astro-cid-ybatimd6]{margin-top:48px}}
+</style></head><body><button class="theme-toggle" type="button" aria-label="Night mode" aria-pressed="false" hidden data-astro-cid-l6lhmie6><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" data-astro-cid-l6lhmie6></path></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><circle cx="12" cy="12" r="4" data-astro-cid-l6lhmie6></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" data-astro-cid-l6lhmie6></path></svg></button><script>
+  (() => {
+    const button = document.querySelector('.theme-toggle');
+    const root = document.documentElement;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const sync = () => {
+      const dark = root.dataset.theme === 'dark';
+      button.setAttribute('aria-pressed', String(dark));
+      if (meta) meta.content = dark ? '#131416' : '#fbfaf7';
+    };
+    button.hidden = false;
+    sync();
+    button.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem('theme', root.dataset.theme);
+      } catch {}
+      sync();
+    });
+  })();
+</script><div class="page" data-astro-cid-ybatimd6><header class="page-header" data-astro-cid-ybatimd6><a class="name page-name" href="/" data-astro-cid-ybatimd6>Abhay</a><nav class="nav" aria-label="Main"><ul><li><a href="/projects/">projects</a></li><li><a href="/writing/" aria-current="page">writing</a></li><li><a href="/photography/">photography</a></li></ul></nav></header><main class="page-main" data-astro-cid-ybatimd6><article data-astro-cid-lyyfm76h><h1 class="post-title" data-astro-cid-lyyfm76h>How One Twitter DM Led to the Experience of a Lifetime</h1><p class="subtitle" data-astro-cid-lyyfm76h>My Takeaways from NFT NYC 2021</p><p class="date" data-astro-cid-lyyfm76h><time datetime="2021-12-20" data-astro-cid-lyyfm76h>20 Dec 2021</time> · <a href="https://medium.com/@rattiabhay/how-one-twitter-dm-led-to-the-experience-of-a-lifetime-40f7cd372251" data-astro-cid-lyyfm76h>originally on Medium</a></p><div class="prose" data-astro-cid-lyyfm76h><p>I made my Twitter account on October 6th. On October 22nd, I sent out a DM to a guy named Ric Burton, filled out a quick form, and a few hours later was notified that I received <strong>a full sponsorship to go to NFT NYC 2021</strong> 😅</p>
+<p>Okay, that sounds super crazy (and it was) but let me backtrack a bit and explain how this all fell into place…</p>
+<p>One of my friends, Aleem Rehmtulla, went to Lisbon for Blockchain Week a little bit prior to my NYC trip. He told me how he was sponsored to head out and <a href="https://aleemrehmtulla.medium.com/takeaways-from-flying-to-lisbon-for-blockchain-week-as-a-15y-o-94279de1daed?source=user_profile---------1-------------------------------">was having the time of his life.</a></p>
+<p>To me, this was really crazy and I remember hoping to one day get an opportunity like that.</p>
+<p>Fast-forward a bit and the guy who sponsored Aleem — Ric Burton — has partnered with a company called Layer3. Ric announces on Twitter that he’s willing to sponsor some kids to go to NFT NYC from November 1st-4th.</p>
+<p>I’ve been following the crypto space since the boom it had back in January but never really dove into it. When I discovered NFTs (non-fungible tokens) in August, I thought they were kind of cool but I was still on the edge with it all. I wanted to be in this space and I knew that this could be my gateway into it…</p>
+<p>Anyways, Aleem tells me about this opportunity — I apply right away, and boom! Less than 24 hours later, I get a message from the founder of Layer3, Brandon Kumar, congratulating me for being chosen as one of the <em>Padawagmi</em> for the NFT NYC trip.</p>
+<p><em>The Padawagmi is the super dope name that all of us scholars called ourselves</em>😇.</p>
+<p>I was super skeptical at first about whether or not this was legit. <strong>Spoiler — it was indeed legit.</strong> I’m so glad I went through with the experience because it ultimately went on to be one of the most memorable weeks of my life.</p>
+<p>Being there for 5 days, there’s a lot to share but I’m going to keep it concise, covering my key takeaways from the experience.</p>
+<h2 id="but-hold-onwhats-annft">But Hold on…What’s an NFT?</h2>
+<p>Before I dive into what I learned, I should probably explain what an NFT is for those who are unfamiliar.</p>
+<p>Briefly, NFT stands for a non-fungible token, which is defined as a unique and non-interchangeable piece of data on a digital ledger.</p>
+<p>This means that it allows pictures, videos, or any other type of data to be owned by people and that ownership can be proven since it’s on the <strong>blockchain</strong>.</p>
+<p><strong>Essentially, this is a way to own stuff on the internet</strong>. Before anyone could screenshot your photo and work and claim it as their own but now that you have the blockchain, someone can prove whether or not they actually have the original.</p>
+<p>You can compare it to how the art market in real life works. Sure, any good artist today could recreate the Mona Lisa to look identical to the original. And sure, you could hang it up in your house, claiming it’s the original. But, it’ll never have the same value as the real Mona Lisa, despite serving the same purpose cosmetically.</p>
+<p>With NFTs, someone could screenshot an NFT that’s worth $300,000 and use it as their profile picture on Twitter but it wouldn’t hold the same value as someone who has the original (and can prove that it is in fact the original!)</p>
+<p>Now, NFTs have applications beyond just being pieces of art. They can be used as licenses or certifications, in the field of fashion, sports, music, and much more. We’re just scratching the surface with this technology and there is so much potential that is yet to be unlocked.</p>
+<h2 id="new-learnings">New Learnings</h2>
+<p>Needless to say, I learned a ton about NFTs &amp; Web3 while I was there. I thought coming into it, I already had a pretty good understanding of how NFTs and everything worked, but I found that there’s so much I didn’t know_._</p>
+<p>So not only was this trip a blast but an incredible learning opportunity. There truly is no better way to learn about something than to surround yourself with highly knowledgeable people who absolutely love what they do.</p>
+<p>Here is a brief overview of a few of the topics that I learned about while I was in NYC</p>
+<h3 id="metaverse">Metaverse</h3>
+<p>Given that NFT NYC happened just a few weeks after Facebook changed their name to Meta, this was all the buzz at every event I went to. I wasn’t too familiar with the concept of the metaverse when I came to New York, but I quickly learned all about it.</p>
+<p>The metaverse is this version of the internet that you can actually interact with and immerse yourself into. It works by using VR and AR technology to create this fully immersive experience right from your desk.</p>
+<p>Needless to say, this technology is the future. Meta knows it, hence their name change and why they are trying so hard to push it. Although it’s still in its early stages, there’s a couple of video games that have already implemented the metaverse and it all looks super cool.</p>
+<p>What I find even more fascinating is that <strong>NFTs can be directly implemented into the metaverse.</strong> For example, let’s say you’re playing a game in the metaverse, instead of characters or cosmetics being these one-time purchase items that essentially hold no value, your character would be an NFT that is unique to you! NFTs will be “<strong>things</strong>” in the metaverse.</p>
+<p>Imagine being on Facebook’s metaverse and being able to purchase upgrades for your profile or various cosmetics, maybe even pieces of land within this world all in the form of NFTs (just a few of the ideas I heard being thrown around in conversation in NYC). Of course, this is all speculative because none of this is confirmed but the potential is all there.</p>
+<h3 id="daos">DAOs</h3>
+<p>DAOs are decentralized autonomous organizations — sounds incredibly sophisticated but they’re actually pretty straightforward.</p>
+<p>They’re essentially these large pools of money (in the form of crypto) that are community funded and community-led. The DAO’s goal and purposes are defined by a smart contract. Anyone can go out and make a DAO, and each of them serves a purpose of some sort — whether that be a charitable purpose or simply a meme.</p>
+<p>Sometimes, in exchange for investing in a DAO, people will receive an ERC20 token or NFT that belongs to that organization.</p>
+<p>For example, even if you’re not involved in the crypto space, you’ve probably heard of ConstitutionDAO, an organization that raised around $50 million in an attempt to buy a piece of the US constitution so that it could be community-owned. They actually got pretty close to achieving their goal but were outbid.</p>
+<p>If you invested money into ConstitutionDAO, you received a $PEOPLE token which is currently worth $0.11. You could imagine that if they actually ended up owning that piece of the constitution, some people would’ve been pretty happy with their decision to invest right now😎</p>
+<h3 id="community--success-wnfts">Community = Success w/ NFTs</h3>
+<p>One of the things you can’t grasp without attending an in-person event is how strong the community backing this entire space is. Every event I went to had an insane amount of energy and positivity radiating through their community.</p>
+<p>When I was talking to people in NYC about what was driving the success of specific NFT collections I got one reoccurring response — <strong>community</strong>.</p>
+<p>In a heavily saturated NFT space, for a collection to be successful, it has to have two key things:</p>
+<ol>
+<li>A feature or quality that’s unique and irreplaceable</li>
+<li><strong>A strong community to support it</strong></li>
+</ol>
+<p>Both of these are interdependent but the community is what’s truly key. You could have an NFT with great functionality yet, if there’s no hype built up for it, it, unfortunately, won’t see the success it has the potential to.</p>
+<p>So how do you identify a strong community🤔?</p>
+<p>Hop in Discords (or go to in-person meetups if you’re fortunate enough) and just start talking to the people.</p>
+<p>While in New York, for example, one of my favorite events was the gallery hosted by the <a href="https://twitter.com/DeadHeadsNFT">Deadheads NFT</a> group. The energy in that place and just the sheer amount of people that showed up to talk about the project was insane and clearly explained the group’s success.</p>
+<h2 id="stepping-out-of-my-comfortzone">Stepping Out of My Comfort Zone</h2>
+<p>I’d consider myself to be someone who’s timid, so getting placed in one of the largest cities in the world during a huge conference was a little overwhelming at first…😳</p>
+<p>But I found that I quickly overcame my shyness after heading to my first event and a big reason for that was because everyone in the NFT community is so welcoming! You could literally go up to <strong>anyone</strong> and strike up some conversation.</p>
+<p>On Twitter, there’s a lot of people who talk about how the early adopters in the NFT community are arrogant and unsupportive to people who are trying to get into the space. Personally, I experienced the exact opposite at NFT NYC. Everyone was there to encourage and promote the space, inviting all the newbies into the space with open arms.</p>
+<p>I also was kind of scared that my lack of knowledge wouldn’t be able to keep up with people who have been in this space for years but turns out that wasn’t the case. It didn’t matter if the person you were speaking to had triple the amount of knowledge you did on Web3, they’d still be open to talking and sharing their wisdom.</p>
+<p>I specifically recall talking to a group of people at the Deadheads NFT event (if you couldn’t already tell I spent a lot of time here). We were all going around discussing future applications of NFTs and I proposed this idea that I’d heard about introducing NFTs into the R&amp;D space. A few of the individuals there were pretty keen on learning more about what I was discussing so I continued to talk about the idea.</p>
+<p>Internally, this made me psyched because up until this point, I was struggling to make conversation with people that went deeper than just surface-level information. I remember at one point during the discussion someone asked me, “You look a little young, how old are you?” to which I replied that I’m 16. It was honestly a bit funny seeing the shock on their faces when they learned that I was a high school student😂.</p>
+<p>Stating my age not only made them curious to learn more about what I was doing at NFT NYC but also increased the overall wow factor from everything that I was saying.</p>
+<p>This turned out to be a key learning point for me — <strong>my age is my superpower</strong>.</p>
+<p>It never struck me until that moment how incredibly fortunate I am to have the opportunity to learn about this space and attend events like NFT NYC at a young age. At a conference where each individual is meeting dozens of people every day, you need something to stand out and for me, that was my age.</p>
+<h2 id="meeting-some-really-coolpeople"><strong>Meeting Some Really Cool People</strong></h2>
+<p>I met so many amazing people in New York who taught me a ton about space and with who I made a bunch of memories. Time to shout out a few of those people ☺</p>
+<h3 id="anett-rolikova"><a href="https://twitter.com/AnettRolikova"><strong>Anett Rolikova</strong></a></h3>
+<p>I had the opportunity to talk to Anett before the Tally x DAO workshop at the Rockefeller Plaza. She’d actually heard about the Padawagmi and was super excited to speak with all of us there.</p>
+<p>Anett told us about how she’s currently working on building an <a href="https://www.nftstandards.wtf/NFT+Standards+Wiki+-+READ.me">NFT Standards Wiki</a> to build further on the current ERC721 standard. Briefly, ERC721 is the current standard that is used to represent and prove one’s ownership of a non-fungible token. The issue is that this standard is quite bare-bones and expensive to run on the ETH blockchain.</p>
+<p>She also introduced us to an alternative standard — ERC1155 — which has many more features than ERC721 and would additionally cost less to run on the blockchain. I had no clue that there were any concerns surrounding ERC721 (again just a prime example of how I wasn’t even aware of how much I didn’t know) and it was genuinely interesting learning about it all.</p>
+<p>Her high energy and continued support of our learning even after NFT NYC have been awesome! It’s great knowing that if I’m ever confused about anything technical with ETH smart contracts that I can refer to Anett 😄</p>
+<h3 id="kamil-sadik"><a href="https://twitter.com/kamilsadik">Kamil Sadik</a></h3>
+<p>Kamil has been such an amazing friend and mentor to me. I met him during the Magic Eden event where he spoke about his NFT collection on Solana.</p>
+<p>Although our interaction in NYC was brief, we kept in touch and he’s been supporting my growth with Web3 and NFTs. He’s given me a ton of personalized advice on NFT investing and understanding where the space is, how to choose a collection to invest in, ETH vs. Solana NFTs, and a lot more. Seeing how he developed his NFT collection through generative art as well as seeing some of the other Web3 projects he’s built is what prompted me to start learning Solidity.</p>
+<p>Aside from Web3 and NFTs, he’s given me a lot of critical life advice in general. Hearing about his journey from traditional finance to DeFi to now generative art has been inspiring. It taught me that building a wide range of expertise is the key to unlocking wealth and freedom for yourself.</p>
+<p>So grateful to have met Kamil 🖤</p>
+<h3 id="avi-schiffmann"><a href="https://medium.com/r?url=https%3A%2F%2Ftwitter.com%2FAviSchiffmann">Avi Schiffmann</a></h3>
+<p>Avi is a web3 developer who I ran into during the Dropmints party. He’s currently working on some projects surrounding the metaverse and is also interested in brain-computer interfaces which is kind of my jam.</p>
+<p>We talked a lot about BCIs and their potential as consumer products with the metaverse. However, the most compelling thing I learned from Avi was about his journey and how he took the unconventional pathway.</p>
+<p>Avi dropped out of high school to pursue his passion for web development, which led to him building a website that achieved hundreds of millions of users each month, exposing him to an invaluable network of other Web2 and Web3 developers, and got him into Harvard.</p>
+<p>Yeah, pretty crazy…🤯</p>
+<p>Now, this doesn’t mean that everyone should go drop out of high school— it’s simply an eye-opener that everyone has their own route to success that will differ greatly from person to person. It’s also a reminder that unconventional success comes from the unconventional path — something I’d heard before but getting to speak with Avi definitely helped me internalize this concept.</p>
+<h3 id="mr-rizen"><a href="https://twitter.com/rizzzzen">Mr. <strong>RiZe</strong>N</a></h3>
+<p>Rizen was one of the first people I met at NFT NYC. He was the person who introduced me to the concept of the metaverse and explained what it was all going to look like in a few years. It was intriguing hearing his perspective on it all given that he’s a product manager and this is his area of expertise.</p>
+<p>In his vision, the metaverse is going to be all the rage to the next generation, that’s what it’s being built and catered for. It’s why Meta has gone with this whole rebrand, they understand that applications like Facebook and Instagram have essentially been optimized to their peak functionality and don’t want to end up like MySpace. They want to shift focus to building something that’s new and fresh, so they’re focusing on the future generation.</p>
+<p>S/o to Rizen for being a great guy and teaching me all about the metaverse!</p>
+<h3 id="the-padawagmi">The Padawagmi</h3>
+<p>Lastly, I want to shout out the people who made this trip go from simply a memorable experience to the trip of a lifetime. I’m so thankful for each and every one of the Padawagmi who was there in NYC with me.</p>
+<p>Going into this trip, I essentially knew nobody so I was quite nervous about how I would manage being at such a large conference alone. Luckily, all of the Padawagmi were super supportive and a lot of us attended events together as a group.</p>
+<p>We made so many memories together —eating breakfast together at the Edison hotel each morning, taking the wrong train on the subway and ending up on the opposite side of the city, frantically walking through the streets of New York trying to locate a venue, successfully hustling our way into a bunch of events, meeting celebrities and role models, and overall just having the time of our lives while doing it.</p>
+<p>Massive thank you to all the Padawagmi, this trip would have been nowhere near as fun without them❤️</p>
+<h2 id="what-im-working-onnow">What I’m Working on Now</h2>
+<p>If you look at some of my past articles or Tweets, you’ll realize that I’m a bit of a neuroscience nerd. Prior to NYC, my full focus was on learning to build brain-computer interfaces.</p>
+<p>Recently though, I’ve taken a bit of a break from all of that. I was so inspired after seeing the various projects that were being built in <strong>Web3</strong> at NFT NYC, that I started to learn how to do some development in the space.</p>
+<p>The past few weeks I’ve been spending time learning how to code in Solidity and refreshing my knowledge of languages like JavaScript. After doing that, I dove into building my first Web3 app through <a href="https://buildspace.so/">Buildspace</a>. It’s still a work in progress but I’m having a ton of fun with the entire development process.</p>
+<h3 id="crypto-nfts">Crypto &amp; NFTs</h3>
+<p>In terms of crypto and NFTs, NYC helped me get my feet wet but now it’s time to take the full plunge. I just invested money into ETH and have my eyes set on a bunch of NFT collections and projects.</p>
+<p>I got my hands on my first NFT the other day, shoutout to Kamil for hooking me up! Check it out below</p>
+<h3 id="nfts-x-neuroscience">NFTs x Neuroscience</h3>
+<p>With piquing interests in both the neuroscience and blockchain space, I’m trying to explore a cross-section between the two. It’s a pretty niche area but there’s still some neat stuff that can be done.</p>
+<p>One of the projects I’m aiming to build next year is generative art based on brain waves in different emotional states and turning it into an NFT collection. It’s a large task but I’ve seen a few people do this and the results are always spectacular. It’d be a great learning experience to test my abilities with building brain-computer interfaces and combine my two areas of work at the moment.</p>
+<p>Definitely stay tuned on my <a href="https://twitter.com/AbhayRatti">Twitter</a> and Medium for updates on that</p>
+<h2 id="reflection">Reflection</h2>
+<p>It’s been a little over a month since my NFT NYC endeavor but it still feels so surreal. I still can’t comprehend that one Twitter DM led to such a life-changing experience. The lesson to takeaway here is about serendipity. If I wasn’t around people who were supporting my growth, like Aleem, I would have never heard of this opportunity.</p>
+<p>The city of New York itself was incredible. I’m from the suburbs so being in an environment that has such a unique culture and moves so fast was unbelievable. Although it was a little frustrating at times, I sort of loved the whole process of just getting lost and having to figure stuff out on the fly while walking around🤠.</p>
+<p>And of course, if I haven’t iterated it enough, all the growth I experienced was incomparable to anything else I’ve ever done in my life. This wasn’t just my first blockchain conference, it was my first conference, ever. I went from being a slightly clueless, super shy kid to someone who is now in contact with a bunch of people in the space and doing Web3 development. Absolutely insane to step back and see the impact that just 5 days of a conference had on me.</p>
+<p>Now it’s all about the next opportunity, the next conference, the next chance to 10x my growth.</p>
+<p>WAGMI 🚀</p>
+<p><strong>Thanks for reading :)</strong><br>
+If you enjoyed this article, you might wanna <a href="https://linktr.ee/abhayratti">check out some of the other stuff</a> I’m working on!</p>
+</div></article><p class="back" data-astro-cid-lyyfm76h><a href="/writing/" data-astro-cid-lyyfm76h>← all writing</a></p></main></div></body></html>

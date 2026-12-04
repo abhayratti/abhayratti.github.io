@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      // Light by default; dark only if the visitor chose it with the toggle. Runs before first paint.
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      })();
+    </script><title>writing · Abhay</title><meta name="description" content="Writing by Abhay."><link rel="canonical" href="https://abhayratti.github.io/writing/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#fbfaf7"><meta property="og:title" content="writing · Abhay"><meta property="og:description" content="Writing by Abhay."><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Nav.BPegq-6d.css"><style>.entries[data-astro-cid-oxezsu4a]{padding:0;list-style:none}.entries[data-astro-cid-oxezsu4a] li[data-astro-cid-oxezsu4a]{grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:32px;display:grid}@media (width<=599.98px){.entries[data-astro-cid-oxezsu4a] li[data-astro-cid-oxezsu4a]{grid-template-columns:minmax(0,1fr)}}.entries[data-astro-cid-oxezsu4a] li[data-astro-cid-oxezsu4a]+li[data-astro-cid-oxezsu4a]{margin-top:14px}time[data-astro-cid-oxezsu4a]{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:15px}.intro[data-astro-cid-67lgijtc]{color:var(--nav);margin:-8px 0 36px}.archived[data-astro-cid-67lgijtc]{margin-top:72px}h2[data-astro-cid-67lgijtc]{font-family:var(--font-serif);color:var(--heading);font-size:22px;font-weight:500;line-height:30px}.note[data-astro-cid-67lgijtc]{color:var(--muted);text-wrap:pretty;margin:4px 0 24px;font-size:15px;line-height:24px}
+.page[data-astro-cid-ybatimd6]{max-width:688px;margin-inline:auto;padding:96px 24px 120px}.page[data-astro-cid-ybatimd6].wide{max-width:1008px}.page-header[data-astro-cid-ybatimd6]{flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 32px;display:flex}.page-name[data-astro-cid-ybatimd6]{font-size:32px;line-height:40px;text-decoration:none}.page-name[data-astro-cid-ybatimd6]:hover{text-decoration:underline 1px}.page-main[data-astro-cid-ybatimd6]{margin-top:72px}:where(.page-main h1){font-family:var(--font-serif);color:var(--heading);margin-bottom:28px;font-size:28px;font-weight:500;line-height:36px}:where(.page-main p+p){margin-top:22px}@media (width<=599.98px){.page[data-astro-cid-ybatimd6]{padding-top:56px}.page-main[data-astro-cid-ybatimd6]{margin-top:48px}}
+</style></head><body><button class="theme-toggle" type="button" aria-label="Night mode" aria-pressed="false" hidden data-astro-cid-l6lhmie6><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" data-astro-cid-l6lhmie6></path></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><circle cx="12" cy="12" r="4" data-astro-cid-l6lhmie6></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" data-astro-cid-l6lhmie6></path></svg></button><script>
+  (() => {
+    const button = document.querySelector('.theme-toggle');
+    const root = document.documentElement;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const sync = () => {
+      const dark = root.dataset.theme === 'dark';
+      button.setAttribute('aria-pressed', String(dark));
+      if (meta) meta.content = dark ? '#131416' : '#fbfaf7';
+    };
+    button.hidden = false;
+    sync();
+    button.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem('theme', root.dataset.theme);
+      } catch {}
+      sync();
+    });
+  })();
+</script><div class="page" data-astro-cid-ybatimd6><header class="page-header" data-astro-cid-ybatimd6><a class="name page-name" href="/" data-astro-cid-ybatimd6>Abhay</a><nav class="nav" aria-label="Main"><ul><li><a href="/projects/">projects</a></li><li><a href="/writing/" aria-current="page">writing</a></li><li><a href="/photography/">photography</a></li></ul></nav></header><main class="page-main" data-astro-cid-ybatimd6><h1 data-astro-cid-67lgijtc>Writing</h1><p class="intro" data-astro-cid-67lgijtc>after a long hiatus of not writing, here are few thoughts that have matured from my journal into slightly more polished pieces</p><p class="placeholder" data-astro-cid-67lgijtc>coming soon</p><section class="archived" aria-labelledby="archived-heading" data-astro-cid-67lgijtc><h2 id="archived-heading" data-astro-cid-67lgijtc>Archived</h2><p class="note" data-astro-cid-67lgijtc>older, less insightful posts from when i was in high school.</p><ul class="entries" data-astro-cid-oxezsu4a><li data-astro-cid-oxezsu4a><a href="/writing/locating-exoplanets-through-machine-learning/" data-astro-cid-oxezsu4a>Locating Exoplanets Through Machine Learning</a><time datetime="2022-10-23" data-astro-cid-oxezsu4a>23 Oct 2022</time></li><li data-astro-cid-oxezsu4a><a href="/writing/working-on-the-hardest-problems-in-retail-at-17/" data-astro-cid-oxezsu4a>Working on the Hardest Problems in Retail at 17</a><time datetime="2022-09-14" data-astro-cid-oxezsu4a>14 Sept 2022</time></li><li data-astro-cid-oxezsu4a><a href="/writing/ethereums-merge-pow-vs-pos/" data-astro-cid-oxezsu4a>Ethereum’s Merge: PoW vs. PoS</a><time datetime="2022-09-10" data-astro-cid-oxezsu4a>10 Sept 2022</time></li><li data-astro-cid-oxezsu4a><a href="/writing/how-one-twitter-dm-led-to-the-experience-of-a-lifetime/" data-astro-cid-oxezsu4a>How One Twitter DM Led to the Experience of a Lifetime</a><time datetime="2021-12-20" data-astro-cid-oxezsu4a>20 Dec 2021</time></li><li data-astro-cid-oxezsu4a><a href="/writing/leveraging-the-most-complicated-object-in-the-universe/" data-astro-cid-oxezsu4a>Leveraging the Most Complicated Object in the Universe</a><time datetime="2021-11-11" data-astro-cid-oxezsu4a>11 Nov 2021</time></li></ul></section></main></div></body></html>

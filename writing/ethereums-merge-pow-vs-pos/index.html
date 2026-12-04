@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      // Light by default; dark only if the visitor chose it with the toggle. Runs before first paint.
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      })();
+    </script><title>Ethereum’s Merge: PoW vs. PoS · Abhay</title><meta name="description" content="Diving into what the Merge looks like on the backend"><link rel="canonical" href="https://medium.com/geekculture/ethereums-merge-pow-vs-pos-3924140ed594"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#fbfaf7"><meta property="og:title" content="Ethereum’s Merge: PoW vs. PoS · Abhay"><meta property="og:description" content="Diving into what the Merge looks like on the backend"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Nav.BPegq-6d.css"><style>.post-title[data-astro-cid-lyyfm76h]{margin-bottom:6px}.subtitle[data-astro-cid-lyyfm76h]{color:var(--nav);margin-bottom:6px}.date[data-astro-cid-lyyfm76h]{color:var(--muted);margin-bottom:36px;font-size:15px}.prose[data-astro-cid-lyyfm76h]{overflow-wrap:break-word}.prose[data-astro-cid-lyyfm76h] :where(p,ul,ol,pre,blockquote)+*{margin-top:22px}.prose[data-astro-cid-lyyfm76h] h2{font-family:var(--font-serif);color:var(--heading);margin:44px 0 14px;font-size:22px;font-weight:500;line-height:30px}.prose[data-astro-cid-lyyfm76h] ul,.prose[data-astro-cid-lyyfm76h] ol{padding-left:1.25em}.prose[data-astro-cid-lyyfm76h] code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em}.prose[data-astro-cid-lyyfm76h] pre{border-radius:4px;padding:16px 18px;font-size:15px;line-height:24px;overflow-x:auto}.prose[data-astro-cid-lyyfm76h] pre code{font-size:inherit}.prose[data-astro-cid-lyyfm76h] blockquote{border-left:2px solid var(--rule);color:var(--nav);margin-inline:0;padding-left:18px}.prose[data-astro-cid-lyyfm76h] img{max-width:100%;height:auto}.back[data-astro-cid-lyyfm76h]{color:var(--muted);margin-top:64px;font-size:15px}
+.page[data-astro-cid-ybatimd6]{max-width:688px;margin-inline:auto;padding:96px 24px 120px}.page[data-astro-cid-ybatimd6].wide{max-width:1008px}.page-header[data-astro-cid-ybatimd6]{flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 32px;display:flex}.page-name[data-astro-cid-ybatimd6]{font-size:32px;line-height:40px;text-decoration:none}.page-name[data-astro-cid-ybatimd6]:hover{text-decoration:underline 1px}.page-main[data-astro-cid-ybatimd6]{margin-top:72px}:where(.page-main h1){font-family:var(--font-serif);color:var(--heading);margin-bottom:28px;font-size:28px;font-weight:500;line-height:36px}:where(.page-main p+p){margin-top:22px}@media (width<=599.98px){.page[data-astro-cid-ybatimd6]{padding-top:56px}.page-main[data-astro-cid-ybatimd6]{margin-top:48px}}
+</style></head><body><button class="theme-toggle" type="button" aria-label="Night mode" aria-pressed="false" hidden data-astro-cid-l6lhmie6><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" data-astro-cid-l6lhmie6></path></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><circle cx="12" cy="12" r="4" data-astro-cid-l6lhmie6></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" data-astro-cid-l6lhmie6></path></svg></button><script>
+  (() => {
+    const button = document.querySelector('.theme-toggle');
+    const root = document.documentElement;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const sync = () => {
+      const dark = root.dataset.theme === 'dark';
+      button.setAttribute('aria-pressed', String(dark));
+      if (meta) meta.content = dark ? '#131416' : '#fbfaf7';
+    };
+    button.hidden = false;
+    sync();
+    button.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem('theme', root.dataset.theme);
+      } catch {}
+      sync();
+    });
+  })();
+</script><div class="page" data-astro-cid-ybatimd6><header class="page-header" data-astro-cid-ybatimd6><a class="name page-name" href="/" data-astro-cid-ybatimd6>Abhay</a><nav class="nav" aria-label="Main"><ul><li><a href="/projects/">projects</a></li><li><a href="/writing/" aria-current="page">writing</a></li><li><a href="/photography/">photography</a></li></ul></nav></header><main class="page-main" data-astro-cid-ybatimd6><article data-astro-cid-lyyfm76h><h1 class="post-title" data-astro-cid-lyyfm76h>Ethereum’s Merge: PoW vs. PoS</h1><p class="subtitle" data-astro-cid-lyyfm76h>Diving into what the Merge looks like on the backend</p><p class="date" data-astro-cid-lyyfm76h><time datetime="2022-09-10" data-astro-cid-lyyfm76h>10 Sept 2022</time> · <a href="https://medium.com/geekculture/ethereums-merge-pow-vs-pos-3924140ed594" data-astro-cid-lyyfm76h>originally on Medium</a></p><div class="prose" data-astro-cid-lyyfm76h><p>If you follow crypto, you’ve definitely heard of the term “Merge” being thrown around lately.</p>
+<p>It sounds like an incredibly ambiguous Marvel and DC crossover but it’s far more impactful than that (arguably at least).</p>
+<p>Simply put, the Merge is the Ethereum blockchain’s transition <strong>from proof of work (PoW) to proof of stake (PoS)</strong>. This change will fundamentally change the consensus protocol that brings decentralization to Ethereum in the first place — likely for good.</p>
+<p>The Merge has been rumoured for quite a while now, often referred to with different names such as “Ethereum 2.0”. People have expected this transition from proof of work to proof of stake for a while now, mainly because it aligns with the Ethereum roadmap of becoming a scalable, secure, and <strong>sustainable</strong> network.</p>
+<p>The sustainability of the blockchains behind cryptocurrencies has been a major concern for many throughout their period of adoption. Proof of work (the protocol used for Ethereum pre-merge) requires very high computational power. For the Ethereum blockchain alone, 112 terawatt-hours of electricity were used in the past year — <strong>more than what the entire Netherlands consumed.</strong></p>
+<p>Unfortunately, most of this electricity that’s being consumed isn’t coming from renewable sources either, leading to a lot of media criticism on the ethics of using cryptocurrencies.</p>
+<p>The intention of the switch to proof of stake is to <strong>lower Ethereum’s energy consumption by 99.9%</strong>, removing the blocker for the environmentally conscious populous to adopt crypto on the Ethereum chain; therefore, giving the whole industry a better name.</p>
+<p>To understand how this energy consumption is lowered so drastically by what appears to be a simple change in consensus mechanism (haha — simple…), it’s first important to understand the status quo with PoW and the changes being brought by PoS.</p>
+<h2 id="understanding-proof-ofwork">Understanding Proof of Work</h2>
+<blockquote>
+<p>A basic understanding of the functionality of a blockchain will be a prerequiste to understanding the following material.</p>
+</blockquote>
+<p>We’re all aware that what makes blockchains unique is the fact that they’re able to create what is essentially a decentralized and secure database. These two features working in conjunction are enabled by a consensus mechanism, where numerous individuals are able to confirm the validity of something as opposed to just one person.</p>
+<p>PoW is the first and most widely-used consensus mechanism in blockchains. It works by using a specific amount of computational power to validate each block by <strong>“unwrapping ”</strong> it from the layer of security it has. Once a block is verified, it can then be added to the blockchain and everyone’s copy of the blockchain can be updated with that block.</p>
+<p>First, though, we need to look at how each block is secured to grasp how this works.</p>
+<h3 id="some-background-on-cryptography">Some Background on Cryptography</h3>
+<p>Each transaction made on the blockchain is added to a block. Once the block has reached the max number of transactions it can hold (which varies depending on the contract being executed), it is wrapped in an <strong>SHA-256 function</strong> — a mathematical algorithm that takes an input and creates a random output of a set number of characters.</p>
+<blockquote>
+<p>Here’s an example:<br>
+<strong><em>Input:</em></strong> _“This is a transaction input”<br>
+_<strong><em>Output:</em></strong> <em>7e22973b7926055f73f8416e9cc9f50e3c1f4f34fcffed7972fdeaac83c1caaa</em></p>
+</blockquote>
+<p>Anytime you make a transaction on the Ethereum network, you can directly view its hash on <a href="https://etherscan.io/">Etherscan</a> by looking up your wallet address.</p>
+<p>The variance of even a single character in the input data will drastically change the output you get; thus, trying to figure out what precisely the input was from the output becomes extremely challenging. However, vice-versa it is much easier — meaning once someone has figured out the input, it’s elementary to verify their answer (simply run it back through the SHA-256 algorithm to see if the output matches up).</p>
+<p>The input data itself contains a variety of strings — including the hash of the previous block. This is how <strong>blocks</strong> are <strong>chained</strong> together in a blockchain. By incorporating the hash of a previous block into the input data of the next, the blocks are connected.</p>
+<p>Anyone with the intent to change or alter the data of one block (remembering that changing even one character would drastically change the entire hash), would then, consequently, have to manipulate the hash of the previous block…and then the one previous to that, and the one before that…</p>
+<p>And this would all have to be done before the next block is added; so unless somebody completely lucks out and is able to guess the hash of the block first try, for 10 million blocks in a row (the current size of the Ethereum chain), there is essentially <strong>no chance</strong> that they would be able to do anything fraudulent.</p>
+<p>The other most important component of the input data though is the <strong>nonce</strong> (number used once). All the other information used for info data like block hashes, timestamp of a block, etc, are publicly available. However, the nonce is a randomly generated string which is the only input data that is not publicly available. Therefore, anyone who wants to decode the SHA-256 function (and thus validate the block) really just needs to solve for the nonce.</p>
+<ul>
+<li><a href="https://ethereum.org/en/developers/docs/consensus-mechanisms/pow/#:~:text=Ethereum%2C%20like%20Bitcoin%2C%20currently%20uses,certain%20kinds%20of%20economic%20attacks.">nonce — for example:</a> 0xd3ee432b4fb3d26b</li>
+</ul>
+<h3 id="miners-and-validators">Miners and validators</h3>
+<p>These “someones” who I’ve been referencing throughout this article are <strong>miners</strong> — a term you’re probably familiar with if you know a bit about blockchain. Miners are just computers that have been specifically built to solve these PoW problems and validate blocks onto the blockchain. These computing rigs are built with very powerful hardware, to ensure they can solve as many blocks as possible in as short of a time as possible.</p>
+<p>As a result of tens of thousands of these computers around the world constantly running, a lot of electricity is used in validating and maintaining the blockchain.</p>
+<p>The incentive for one to go out of their way, purchase all the parts to assemble a machine like this, and then pay the operating cost all stems from the very currency they’re validating — Ether (ETH). For every block that a minor validates, they are awarded 2 Ether as well as any gas fees associated.</p>
+<p>Gas fees are a cost that comes with committing any transaction on the Ethereum blockchain. Depending on how quickly you want your transaction to go through, you pay a gas fee as an added incentive for the miner to prioritize validating your transaction over all others.</p>
+<h3 id="tldr-onpow">TL;DR on PoW</h3>
+<p>With this brief deep dive into PoW, it becomes evident why this has been the go-to protocol for such a while. The chain can make itself insusceptible to fraud by creating <strong>a barrier through computational power</strong>. Until or unless someone is able to develop hardware that is more powerful than the current computing rigs that miners use (which also have their hardware constantly updated), the blockchain remains immune to fraud.</p>
+<p>Even in the event that for whatever reason, one group has access to hardware that is vastly superior to what everyone else has, the blockchain can just be programmed to include more characters in the nonce (<a href="https://www.quora.com/Why-is-difficulty-measured-in-hash-s-leading-zeroes">leading 0s in the hash</a>), which increases the block difficulty.</p>
+<h2 id="understanding-proof-ofstake">Understanding Proof of Stake</h2>
+<blockquote>
+<p>A moderate level of technical depth on proof of work is a prerequisite to understanding proof of stake — but look, now you have that!</p>
+</blockquote>
+<p>One of the issues outlined with PoW was the high levels of computational power needed to maintain the blockchain. It’s not necessarily the actual solving of a hash that requires high levels of computing power (almost any modern device could do that in a fairly short period of time), but rather the competition that is driven by the incentive offered for every block validated.</p>
+<p>There are no participation points on the Ethereum blockchain. You either validate a block and get the Ether reward or you don’t. Resultantly, people optimize to have the most powerful machines in order to outcompete the other miners on the network and solve blocks first. This competition is what drives the need for expensive and energy-demanding computers to be miners.</p>
+<h3 id="removing-the-need-for-powerful-hardware--large-energy-consumption">Removing the Need for Powerful Hardware &amp; Large Energy Consumption</h3>
+<p>The intention with PoS is to completely eliminate the need for high energy consumption machines by targeting the root cause — hardware-driven competition. PoS shifts the driver of competition from energy expenditure to ETH expenditure.</p>
+<p>Essentially, in a PoS consensus protocol, the miners/validators are only those who stake their own <strong>ETH as collateral</strong> on a <a href="https://www.ibm.com/topics/smart-contracts">smart contract</a>. In the event that any miner is identified to be committing fraudulent transactions, their staked ETH is destroyed.</p>
+<p>The way a block is validated still, fundamentally, remains the same. A miner must try and find the nonce value. However, it’s no longer a race to solve the block before another miner. Although this <strong>eliminates the need to have top-of-the-line hardware to enter the space</strong>, it poses another barrier to entry — money.</p>
+<p>As per the <a href="https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#top">Ethereum documentation</a> on 06/09/2022, at the very minimum, a miner must stake at least 32 ETH (roughly $60,000 at the time of writing) in order to be part of the validating group. On top of this, in PoS, a miner is chosen based on how much ETH they have staked. The more ETH that a party stakes, <strong>the higher their chances</strong> are of being given a block to validate. Thus, it still isn’t making crypto mining something that’s easily accessible for the average person, which is in ways good and bad (a debate for a separate article).</p>
+<h3 id="tldr-onpos">TL;DR on PoS</h3>
+<p>Overall, the elimination of competition based on just CPU power means that far less computational power is used — as mentioned in the intro, <strong>99.95%</strong> <strong>less energy</strong> will be needed to maintain the Ethereum blockchain post-Merge.</p>
+<p>PoS as a whole seems to be the golden balance of all consensus protocols, due to its ability to continue to push out transactions at as high a speed as PoW while also remaining environmentally conscious and increasing the equitability of any participant in the blockchain to join as a validator.</p>
+<h2 id="the-stages-of-the-pos-transition">The Stages of the PoS Transition</h2>
+<blockquote>
+<p>Vocabulary and topics mentioned in this section will be foreign to what was just covered. The intention is to provide a high level overview on what the implementation plan of the Merge will look like, to gain a sense of the complexities in a transition from PoW to PoS.</p>
+</blockquote>
+<p>For many years, numerous blockchains like Cardano, Polkadot, and Polygon have used PoS. This consensus protocol isn’t anything new that we’re seeing for the first time.</p>
+<p>What makes the Merge such a big deal is that it’s the first time any major blockchain is transitioning its consensus protocol from one to another. As described by a <a href="https://www.forbes.com/sites/ninabambysheva/2022/09/06/first-phase-of-ethereum-merge-biggest-thing-in-crypto-since-bitcoin-goes-live/?sh=1d0aba2117db">Forbes article,</a> it’s the equivalent of changing the engine of a spaceship mid-flight — <strong>very risky &amp; very complex</strong>.</p>
+<p>Accordingly, a precise roadmap has been developed since at least December 1st, 2020, to ensure this transition remains as smooth as possible. Below is a visual representation of what the roadmap for the Merge looks like.</p>
+<p>Let’s break this down.</p>
+<p>One of the main concepts to understand with this Merge is the existence of the <strong>Beacon Chain</strong> (green line, referred to as the “consensus layer”) and the <strong>Ethereum Mainnet</strong> (black line, referred to as the “execution layer”). The Beacon Chain uses the PoS consensus mechanism but it currently does not host any of the transactions made on the Ethereum network. Those all still remain on the Mainnet, which as we know uses PoW.</p>
+<p>There is still activity happening on the Beacon Chain, it’s just that none of the blocks created at the moment deal with real Ethereum. It’s primarily focused on just building a ledger for all the wallets of validators that are going to be on the chain.</p>
+<p>Back to the roadmap— a few days ago on September 6th, the <strong>Bellatrix hard fork</strong> took place which updated the codebase on the Beacon Chain and prompted <a href="https://ethereum.org/en/developers/docs/nodes-and-clients/#:~:text=A%20%22node%22%20is%20any%20instance,and%20keeps%20the%20network%20secure.">nodes</a> on the Ethereum chain to update their clients in preparation to begin creating blocks on the Beacon. At a high level, it was <strong>the final update</strong> that the Ethereum blockchain needed before the Merge.</p>
+<p>What’s left now is the Paris update, which is when the <strong>Beacon Chain and Mainnet will merge</strong> to be one, and all future transactions will be validated on a PoS consensus mechanism. There’s still a little bit of uncertainty on when exactly this update will come out but it’s expected to be around the 15th of September.</p>
+<p>This update will be executed once the execution layer reaches a Total Terminal Difficulty (TTD) of 58750000000000000000000. The TTD is a way to measure the mining difficulty on the network as a whole, and it will be used as a way to specify what the final block on the PoW consensus mechanism will be. Once a block reaches this level of difficulty, all the subsequent blocks that are added to the chain will be done through PoS (after an epoch of 12 minutes).</p>
+<p>In short — <strong>it gives the green light for the Merge to go ahead and take place.</strong></p>
+<h2 id="how-does-this-impact-mycrypto">“How does this impact my crypto?”</h2>
+<p>You’d expect that because of this massive change happening on the backend, you, someone who holds ETH, will have to make note of some changes this makes to your crypto trading lifestyle.</p>
+<p>Well, it actually changes nothing.</p>
+<ul>
+<li>Gas fees — those stay the same.</li>
+<li>Time to process a transaction — that stays the same (roughly).</li>
+<li>The way of making a transaction — also remains the same.</li>
+</ul>
+<p>Although the transition to PoS will yield massive benefits for the Ethereum blockchain and the industry as a whole, the design and rollout have been done intentionally to ensure the <strong>experience for the end-user remains the same.</strong></p>
+<p>Those who are against the Merge (which are very far and few) seem to be anybody with a stake in the current ways of crypto mining (own expensive rigs, invested in companies that do crypto mining, etc.). Resistance to change is always expected, as it’s impossible to accommodate every group. Yet, it seems as though nearly everyone, except this small group, will benefit from the Merge.</p>
+<h2 id="final-thoughts">Final Thoughts</h2>
+<p>What Ethereum is doing here with its transition from PoW to PoS is nothing short of incredible. As one of the largest blockchains by both activity and market cap (currently sitting at over $200 billion), they’re leading what is quite possible a revolution in the crypto industry.</p>
+<p>The scrutiny that blockchain and crypto have fallen under from the media is immense. Concerns about the environmental implications of the vast amounts of energy usage coming from non-renewable sources have always linked the words crypto or blockchain with a negative connotation in the minds of many.</p>
+<p><strong>This is a turning point.</strong></p>
+<p>Not only has there been overwhelming levels of support for the switch to the Merge, but the fact that Ethereum is showing that is possible will inevitably prompt other blockchains, and more importantly, future ones, to follow.</p>
+<p>Many often forget that crypto and blockchain technology as a whole is ridiculously early in its lifespan. Ethereum still has so much of its broader roadmap to go in becoming the most sustainable, scalable, and secure blockchain out there.</p>
+<p>Cool — let’s think <strong>even bigger.</strong></p>
+<p>Any nonfiscal blockchain projects that have been held back from this barrier of environmental concerns no longer have that blocker. Future solutions and ideations that previously ruled out blockchain will now have one more reason to adopt the technology. This includes large corporations, hospitals, sectors of the government, the financial industry — you name it.</p>
+<p>Companies like Meta, Facebook, and Microsoft have been known to mingle with blockchain technologies experimentally, but are years away from releasing any type of decentralized service to their consumers as a result of barriers around sustainability and scalability. The Merge is taking a step in the right direction for enabling this tech to reach more widespread adoption.</p>
+<p>The direct impact of the Merge is evident — <strong>lower environmental impact</strong>. But its potential to be one of the most fundamental changes that lead to wider adoption of decentralization technology is a ripple effect that I think we’ll witness over the next coming years.</p>
+<hr>
+<p><a href="https://medium.com/geekculture/ethereums-merge-pow-vs-pos-3924140ed594">Ethereum’s Merge: PoW vs. PoS</a> was originally published in <a href="https://medium.com/geekculture">Geek Culture</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p>
+</div></article><p class="back" data-astro-cid-lyyfm76h><a href="/writing/" data-astro-cid-lyyfm76h>← all writing</a></p></main></div></body></html>

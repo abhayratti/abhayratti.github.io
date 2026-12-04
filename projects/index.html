@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>
+      // Light by default; dark only if the visitor chose it with the toggle. Runs before first paint.
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem('theme');
+        } catch {}
+        document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      })();
+    </script><title>projects · Abhay</title><meta name="description" content="Engineering projects by Abhay."><link rel="canonical" href="https://abhayratti.github.io/projects/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#fbfaf7"><meta property="og:title" content="projects · Abhay"><meta property="og:description" content="Engineering projects by Abhay."><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Nav.BPegq-6d.css"><style>.projects[data-astro-cid-yjitjrjk]{padding:0;list-style:none}.projects[data-astro-cid-yjitjrjk] li[data-astro-cid-yjitjrjk]+li[data-astro-cid-yjitjrjk]{margin-top:24px}.projects[data-astro-cid-yjitjrjk] a[data-astro-cid-yjitjrjk]{color:var(--heading)}.projects[data-astro-cid-yjitjrjk] p[data-astro-cid-yjitjrjk]{color:var(--muted);margin-top:2px;font-size:16px;line-height:26px}
+.page[data-astro-cid-ybatimd6]{max-width:688px;margin-inline:auto;padding:96px 24px 120px}.page[data-astro-cid-ybatimd6].wide{max-width:1008px}.page-header[data-astro-cid-ybatimd6]{flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 32px;display:flex}.page-name[data-astro-cid-ybatimd6]{font-size:32px;line-height:40px;text-decoration:none}.page-name[data-astro-cid-ybatimd6]:hover{text-decoration:underline 1px}.page-main[data-astro-cid-ybatimd6]{margin-top:72px}:where(.page-main h1){font-family:var(--font-serif);color:var(--heading);margin-bottom:28px;font-size:28px;font-weight:500;line-height:36px}:where(.page-main p+p){margin-top:22px}@media (width<=599.98px){.page[data-astro-cid-ybatimd6]{padding-top:56px}.page-main[data-astro-cid-ybatimd6]{margin-top:48px}}
+</style></head><body><button class="theme-toggle" type="button" aria-label="Night mode" aria-pressed="false" hidden data-astro-cid-l6lhmie6><svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" data-astro-cid-l6lhmie6></path></svg><svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" data-astro-cid-l6lhmie6><circle cx="12" cy="12" r="4" data-astro-cid-l6lhmie6></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" data-astro-cid-l6lhmie6></path></svg></button><script>
+  (() => {
+    const button = document.querySelector('.theme-toggle');
+    const root = document.documentElement;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const sync = () => {
+      const dark = root.dataset.theme === 'dark';
+      button.setAttribute('aria-pressed', String(dark));
+      if (meta) meta.content = dark ? '#131416' : '#fbfaf7';
+    };
+    button.hidden = false;
+    sync();
+    button.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem('theme', root.dataset.theme);
+      } catch {}
+      sync();
+    });
+  })();
+</script><div class="page" data-astro-cid-ybatimd6><header class="page-header" data-astro-cid-ybatimd6><a class="name page-name" href="/" data-astro-cid-ybatimd6>Abhay</a><nav class="nav" aria-label="Main"><ul><li><a href="/projects/" aria-current="page">projects</a></li><li><a href="/writing/">writing</a></li><li><a href="/photography/">photography</a></li></ul></nav></header><main class="page-main" data-astro-cid-ybatimd6><h1 data-astro-cid-yjitjrjk>Projects</h1><ul class="projects" data-astro-cid-yjitjrjk><li data-astro-cid-yjitjrjk><a href="/projects/high-vacuum-plasma-sputtering-chamber/" data-astro-cid-yjitjrjk>High Vacuum Plasma Sputtering Chamber</a><p data-astro-cid-yjitjrjk>A sputtering chamber to deposit thin metal films on silicon wafers, at the Waterloo Hacker Fab.</p></li><li data-astro-cid-yjitjrjk><a href="/projects/thermal-oxidation-tube-furnace/" data-astro-cid-yjitjrjk>Thermal Oxidation Tube Furnace</a><p data-astro-cid-yjitjrjk>An 1100°C tube furnace for oxide growth and doping, at the Waterloo Hacker Fab.</p></li><li data-astro-cid-yjitjrjk><a href="/projects/3d-printed-forklift-microbot/" data-astro-cid-yjitjrjk>3D-Printed Forklift Microbot</a><p data-astro-cid-yjitjrjk>A 5x7cm autonomous forklift microbot to transport and position wafers, built at a 36-hour hardware hackathon.</p></li><li data-astro-cid-yjitjrjk><a href="/projects/lego-ev3-robotic-cnc-lathe/" data-astro-cid-yjitjrjk>LEGO EV3 Robotic CNC Lathe</a><p data-astro-cid-yjitjrjk>A miniature CNC lathe that cuts foam workpieces from hand-drawn line profiles, for a Mechatronics Engineering semester project.</p></li><li data-astro-cid-yjitjrjk><a href="/projects/high-performance-go-kart/" data-astro-cid-yjitjrjk>(not so) High Performance Go Kart</a><p data-astro-cid-yjitjrjk>A gas-powered go-kart designed in two weeks using an old lawn mower engine.</p></li><li data-astro-cid-yjitjrjk><a href="/projects/autonomous-guard-robot/" data-astro-cid-yjitjrjk>Autonomous Guard Robot</a><p data-astro-cid-yjitjrjk>A Bracket Bot retrofitted into an autonomous perimeter-guarding platform, built in a 48-hour hackathon.</p></li></ul></main></div></body></html>
